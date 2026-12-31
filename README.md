@@ -1,70 +1,37 @@
-# Getting Started with Create React App
+# Gestion des Comptes Bancaires
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+## Objectif
 
-## Available Scripts
+L'objectif de ce TP est de créer une interface web simple qui communique avec un service de gestion de comptes bancaires. Elle permet de :
 
-In the project directory, you can run:
+- afficher la liste des comptes existants ;
+- ajouter un nouveau compte à l'aide d'un formulaire ;
+- voir la liste se mettre à jour après chaque ajout.
 
-### `npm start`
+## Captures d'écran
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+### 1. Données renvoyées par le service
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+![Données renvoyées par le service](Screenshots/Image1.png)
 
-### `npm test`
+Le service renvoie trois comptes. Chaque compte possède un identifiant, un solde, une date de création et un type (courant ou épargne).
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+### 2. Page principale
 
-### `npm run build`
+![Page principale](Screenshots/Image2.png)
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+La page contient le formulaire d'ajout en haut et la liste des comptes en dessous. Les trois comptes existants sont affichés dans le tableau.
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+> Les soldes diffèrent de ceux de la première capture, car les données ont changé après le redémarrage du service.
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+### 3. Ajout d'un compte
 
-### `npm run eject`
+![Ajout d'un compte](Screenshots/Image3.png)
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+Un compte épargne avec un solde de 5000 et la date du 21/11/2026 est saisi dans le formulaire. Le message « Compte ajouté » confirme l'enregistrement.
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+### 4. Liste mise à jour
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+![Liste mise à jour](Screenshots/Image4.png)
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+Le nouveau compte apparaît dans la liste avec l'identifiant 4, et le formulaire est vidé pour permettre une nouvelle saisie.
